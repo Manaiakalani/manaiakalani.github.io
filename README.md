@@ -1,10 +1,16 @@
-# manaiakalani.github.io
-
-Personal portfolio & project hub for **Maximilian Stein**: Community Strategy Lead for **Microsoft Intune** and **Microsoft Security** within Customer Experience Engineering (CxE).
+<div align="center">
+  <img src="public/favicon.png" alt="manaiakalani.github.io logo" width="96" />
+  <h1>manaiakalani.github.io</h1>
+  <p>Personal portfolio & project hub for <strong>Maximilian Stein</strong>: Community Strategy Lead for <strong>Microsoft Intune</strong> and <strong>Microsoft Security</strong> within Customer Experience Engineering (CxE).</p>
+  <p>
+    <a href="#tech-stack">Tech Stack</a> &middot;
+    <a href="#local-development">Local Development</a> &middot;
+    <a href="#license">License</a>
+  </p>
+  <img src="docs/screenshot.png" alt="manaiakalani.github.io home" width="800" />
+</div>
 
 🌐 **Live:** [manaiakalani.github.io](https://manaiakalani.github.io)
-
-![manaiakalani.github.io home](docs/screenshot.png)
 
 ## Tech Stack
 
