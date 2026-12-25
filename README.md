@@ -16,7 +16,7 @@
 
 | Layer      | Technology                                      |
 | ---------- | ----------------------------------------------- |
-| Framework  | [Next.js 15](https://nextjs.org/) (App Router)  |
+| Framework  | [Next.js 16](https://nextjs.org/) (App Router)  |
 | Language   | [TypeScript](https://www.typescriptlang.org/)    |
 | Styling    | [Tailwind CSS v4](https://tailwindcss.com/)      |
 | Components | [shadcn/ui](https://ui.shadcn.com/) patterns     |
@@ -40,6 +40,24 @@ npm run build
 ```
 
 Static output is generated in the `out/` directory.
+
+## Checks & Tests
+
+```bash
+npm run lint
+npm run typecheck
+npm run build
+npm test
+```
+
+`npm test` runs the local smoke tests in `tests/smoke.test.mjs` against the
+`out/` static export (it checks exported pages, key content, and that internal
+links and assets resolve). Run `npm run build` first. It has no network or
+production dependency, and the same gate runs in CI
+(`.github/workflows/ci.yml`).
+
+`tests/font-audit.spec.ts` is a separate Playwright audit that targets the
+live production site; it is not part of CI.
 
 ## License
 
