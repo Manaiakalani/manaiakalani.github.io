@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   title: "About",
   description:
     "Learn about Maximilian Stein — Community Strategy Lead for Microsoft Intune & Microsoft Security in Customer Experience Engineering (CxE).",
+  alternates: { canonical: "/about/" },
 };
 
 const TECH_STACK = [

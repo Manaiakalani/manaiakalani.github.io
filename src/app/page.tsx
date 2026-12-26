@@ -6,6 +6,10 @@ import { TypingEffect } from "@/components/typing-effect";
 import { FEATURED_PROJECTS } from "@/data/projects";
 import { Separator } from "@/components/ui/separator";
 
+export const metadata = {
+  alternates: { canonical: "/" },
+};
+
 const HERO_PROJECTS = FEATURED_PROJECTS.slice(0, 6);
 
 export default function HomePage() {

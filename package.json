@@ -2,6 +2,23 @@
   "name": "manaiakalani-github-io",
   "version": "1.0.0",
   "private": true,
+  "description": "Personal portfolio and project hub for Maximilian Stein — Community Strategy Lead for Microsoft Intune and Microsoft Security. Built with Next.js, shadcn/ui and Tailwind CSS.",
+  "keywords": [
+    "manaiakalani",
+    "maximilian-stein",
+    "portfolio",
+    "portfolio-website",
+    "project-hub",
+    "nextjs",
+    "react",
+    "shadcn-ui",
+    "tailwindcss",
+    "typescript",
+    "github-pages",
+    "microsoft-intune",
+    "microsoft-security"
+  ],
+  "license": "MIT",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
