@@ -24,8 +24,15 @@ function readPage(relativePath) {
     `Missing build output: out/${relativePath}. Run "npm run build" before "npm test".`
   );
   // React inserts `<!-- -->` separators between text nodes in the static
-  // export; strip comments so assertions can match rendered copy.
-  return readFileSync(file, "utf8").replaceAll(/<!--[\s\S]*?-->/g, "");
+  // export; strip comments (repeatedly, so nested comment fragments cannot
+  // survive a single pass) so assertions can match rendered copy.
+  let html = readFileSync(file, "utf8");
+  let previous;
+  do {
+    previous = html;
+    html = html.replaceAll(/<!--[\s\S]*?-->/g, "");
+  } while (html !== previous);
+  return html;
 }
 
 test("static export contains all pages", () => {
